@@ -4,7 +4,7 @@
 
 NUCLEO-F103RB로 BLDC 모터의 속도와 위치를 제어하는 6-Step 펌웨어입니다.
 SimpleFOC 라이브러리는 쓰지 않고 엔코더 기반 정류, 속도 PI, 위치 제어를 직접 작성했습니다.
-같은 모터를 전류로 제어한 FOC 프로젝트와 비교하려고 만들었습니다.
+같은 모터를 전류로 제어한 [FOC 프로젝트](https://github.com/Jung-JJ/stm32-bldc-foc)와 비교하려고 만들었습니다.
 
 ![제어 구조](docs/structure.png)
 
@@ -12,7 +12,9 @@ SimpleFOC 라이브러리는 쓰지 않고 엔코더 기반 정류, 속도 PI, �
 
 ## 동작 영상
 
-<img src="docs/demo.gif" width="360">
+<a href="https://youtu.be/gTqGmZzzCGo"><img src="docs/demo.gif" width="360"></a>
+
+[유튜브에서 보기](https://youtu.be/gTqGmZzzCGo)
 
 ## 하드웨어
 
